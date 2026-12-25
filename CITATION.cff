@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite this release and the original data sources listed in the README.
+title: Actigy BPO Insurance filing workload calculator
+type: software
+authors:
+- name: Actigy BPO
+  website: https://actigy.com/
+version: 1.0.0
+date-released: '2026-12-25'
+repository-code: https://github.com/ActigyBPO/insurance-filing-workload-calculator
+url: https://actigy.com/resources/surplus-lines-filings-by-line/
+abstract: Actigy BPO calculator for insurance filing intake and exception handling. Compare ten US surplus lines by filing
+  volume and premium per item using WSIA midyear data for 2025 and 2026.
+keywords:
+- insurance
+- insurance-analytics
+- surplus-lines
+- workload-estimation
+- dataset
